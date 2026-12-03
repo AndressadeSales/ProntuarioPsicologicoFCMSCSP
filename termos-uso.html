@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termos de Uso - PsiSaúde</title>
+
+    <script>
+        if (localStorage.getItem("sidebarClosed") === "true") {
+            document.documentElement.classList.add("sidebar-fechada");
+        }
+    </script>
+
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="termos-uso.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <div class="top-left">
+        <button class="menu-btn" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <h1 class="logo">PsiSaúde</h1>
+    </div>
+
+    <div class="top-right">
+        <i class="fa-solid fa-bell"></i>
+
+        <div class="user-menu">
+            <div class="user-trigger" onclick="toggleUserMenu()">
+                <i class="fa-solid fa-user"></i>
+
+                <div class="user-info">
+                    <strong id="nomeUsuarioTopo">Andressa de Sales Fernandes</strong>
+                    <span id="cargoUsuarioTopo">Administrador(a)</span>
+                </div>
+
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+
+            <div class="dropdown-menu" id="dropdownMenu">
+                <a href="alterar-senha.html"><i class="fa-solid fa-key"></i> Alterar senha</a>
+                <a href="links-uteis.html"><i class="fa-solid fa-link"></i> Links úteis</a>
+                <a href="manual.html"><i class="fa-solid fa-circle-info"></i> Sobre</a>
+                <a href="termos-uso.html"><i class="fa-solid fa-file-lines"></i> Termos de uso</a>
+                <hr>
+                <a href="#" onclick="sair()"><i class="fa-solid fa-right-from-bracket"></i> Sair</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+
+    <aside class="sidebar" id="sidebar">
+        <ul>
+            <li onclick="window.location.href='agenda.html'">
+                <i class="fa-solid fa-calendar-days"></i>
+                <span class="text">Agenda</span>
+            </li>
+
+            <li onclick="window.location.href='lista-atendimento.html'">
+                <i class="fa-solid fa-list-check"></i>
+                <span class="text">Lista de Atendimento</span>
+            </li>
+
+            <li onclick="window.location.href='prontuarios.html'">
+                <i class="fa-solid fa-file-medical"></i>
+                <span class="text">Prontuários</span>
+            </li>
+
+            <li onclick="window.location.href='lista-colaboradores.html'">
+                <i class="fa-solid fa-users-gear"></i>
+                <span class="text">Colaboradores</span>
+            </li>
+
+            <li onclick="window.location.href='adicionar-paciente.html'">
+                <i class="fa-solid fa-user-plus"></i>
+                <span class="text">Adicionar Paciente</span>
+            </li>
+
+            <li onclick="window.location.href='adicionar-colaborador.html'">
+                <i class="fa-solid fa-user-doctor"></i>
+                <span class="text">Adicionar Colaborador</span>
+            </li>
+
+            <li onclick="window.location.href='adicionar-aluno.html'">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span class="text">Adicionar Aluno</span>
+            </li>
+
+            <li onclick="window.location.href='atividade-coletiva.html'">
+                <i class="fa-solid fa-people-group"></i>
+                <span class="text">Atividade Coletiva</span>
+            </li>
+
+            <li onclick="window.location.href='relatorios.html'">
+                <i class="fa-solid fa-chart-column"></i>
+                <span class="text">Relatórios</span>
+            </li>
+
+            <li onclick="window.location.href='auditoria.html'">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span class="text">Auditoria</span>
+            </li>
+
+            <li onclick="window.location.href='configuracoes.html'">
+                <i class="fa-solid fa-gear"></i>
+                <span class="text">Configurações</span>
+            </li>
+        </ul>
+    </aside>
+
+    <main class="content">
+
+        <div class="cabecalho-pagina">
+            <div class="icone-pagina">
+                <i class="fa-solid fa-file-signature"></i>
+            </div>
+
+            <div>
+                <h2>Termos de Uso e Sigilo Profissional</h2>
+                <p>Leia atentamente as diretrizes institucionais e registre sua assinatura digital de aceite.</p>
+            </div>
+        </div>
+
+        <!-- Documento dos Termos -->
+        <section class="card card-termos">
+            <div class="termos-topo">
+                <span class="badge-doc"><i class="fa-solid fa-shield-halved"></i> Documento Oficial • Versão 2026.1</span>
+                <span id="statusAssinaturaBadge" class="status-badge pendente">
+                    <i class="fa-solid fa-clock"></i> Assinatura Pendente
+                </span>
+            </div>
+
+            <div class="termos-texto" id="caixaTextoTermos">
+                <h3>1. Objeto e Finalidade do Sistema</h3>
+                <p>O presente Termo de Uso regula o acesso e a utilização do sistema <strong>PsiSaúde — Prontuário Eletrônico Psicológico</strong>, destinado exclusivamente às atividades assistenciais, acadêmicas, de supervisão clínica e de gestão administrativa da unidade de Psicologia.</p>
+
+                <h3>2. Credenciais de Acesso e Responsabilidade Pessoal</h3>
+                <p>O acesso ao sistema é pessoal, intransferível e protegido por senha individual. O usuário compromete-se a:</p>
+                <ul>
+                    <li>Manter absoluto sigilo sobre suas credenciais de autenticação, não as compartilhando com terceiros, colegas ou estagiários.</li>
+                    <li>Encerrar sua sessão (botão <em>Sair</em>) sempre que se ausentar da estação de trabalho ou utilizar computadores compartilhados.</li>
+                    <li>Comunicar imediatamente à administração qualquer suspeita de acesso indevido ou comprometimento de sua conta.</li>
+                </ul>
+
+                <h3>3. Sigilo Ético e Normativas da Psicologia</h3>
+                <p>Todo registro realizado no PsiSaúde deve observar rigorosamente o <strong>Código de Ética Profissional do Psicólogo</strong>, a <strong>Resolução CFP nº 01/2009</strong> (registro documental e guarda de prontuários) e a <strong>Resolução CFP nº 06/2019</strong> (elaboração de documentos psicológicos), limitando-se às informações estritamente necessárias ao acompanhamento clínico.</p>
+
+                <h3>4. Proteção de Dados Pessoais Sensíveis (LGPD)</h3>
+                <p>Em conformidade com a <strong>Lei Geral de Proteção de Dados (Lei nº 13.709/2018)</strong>, os dados clínicos e cadastrais dos pacientes são classificados como <em>dados pessoais sensíveis</em>. É expressamente vedado copiar, fotografar, exportar ou divulgar informações de prontuários para fins externos não autorizados.</p>
+
+                <h3>5. Auditoria e Rastreabilidade</h3>
+                <p>Todas as operações de consulta, inserção, edição e impressão de prontuários são registradas automaticamente no módulo de <strong>Auditoria</strong> com identificação de usuário, data e horário, podendo ser auditadas pela coordenação e supervisão clínica.</p>
+            </div>
+        </section>
+
+        <!-- Bloco de Assinatura Digital (Exibido enquanto não assinado) -->
+        <section class="card card-assinatura" id="blocoAssinar">
+            <h3><i class="fa-solid fa-pen-nib"></i> Assinatura Digital de Aceite</h3>
+
+            <form id="formAssinatura">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="nomeSignatario">Nome Completo do(a) Signatário(a) *</label>
+                        <input type="text" id="nomeSignatario" required placeholder="Digite seu nome completo">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="documentoSignatario">CRP / Registro Institucional / CPF *</label>
+                        <input type="text" id="documentoSignatario" required placeholder="Ex: CRP 06/123456 ou RA">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <div class="label-canvas-row">
+                        <label>Desenhe sua assinatura no quadro abaixo *</label>
+                        <button type="button" class="btn-limpar-canvas" onclick="limparAssinatura()">
+                            <i class="fa-solid fa-eraser"></i> Limpar assinatura
+                        </button>
+                    </div>
+
+                    <div class="canvas-wrapper">
+                        <canvas id="canvasAssinatura" width="700" height="170"></canvas>
+                        <span class="canvas-placeholder" id="canvasPlaceholder">Assine aqui com o mouse ou dedo</span>
+                    </div>
+                </div>
+
+                <label class="checkbox-aceite">
+                    <input type="checkbox" id="checkConcordancia" required>
+                    <span>Declaro que li integralmente os <strong>Termos de Uso e Sigilo Profissional</strong> acima e concordo em cumpri-los sob pena das sanções éticas, acadêmicas e legais cabíveis.</span>
+                </label>
+
+                <div id="feedbackAssinatura" class="feedback-msg"></div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-salvar">
+                        <i class="fa-solid fa-file-signature"></i> Assinar Digitalmente e Confirmar Aceite
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Comprovante de Assinatura Digital (Exibido após assinar) -->
+        <section class="card card-comprovante hidden" id="blocoComprovante">
+            <div class="comprovante-header">
+                <div>
+                    <h3><i class="fa-solid fa-circle-check"></i> Termo Assinado Digitalmente</h3>
+                    <p>Registro eletrônico validado e armazenado no sistema PsiSaúde.</p>
+                </div>
+                <div class="comprovante-botoes">
+                    <button type="button" class="btn-secundario" onclick="window.print()">
+                        <i class="fa-solid fa-print"></i> Imprimir Comprovante
+                    </button>
+                    <button type="button" class="btn-revogar" onclick="novaAssinatura()">
+                        <i class="fa-solid fa-rotate-left"></i> Assinar Novamente
+                    </button>
+                </div>
+            </div>
+
+            <div class="comprovante-detalhes">
+                <div class="detalhe-item">
+                    <span>Signatário(a):</span>
+                    <strong id="compNome">-</strong>
+                </div>
+                <div class="detalhe-item">
+                    <span>Registro / Documento:</span>
+                    <strong id="compDocumento">-</strong>
+                </div>
+                <div class="detalhe-item">
+                    <span>Data e Hora do Aceite:</span>
+                    <strong id="compDataHora">-</strong>
+                </div>
+                <div class="detalhe-item">
+                    <span>Código de Autenticação (Hash):</span>
+                    <code id="compHash">-</code>
+                </div>
+            </div>
+
+            <div class="assinatura-salva-box">
+                <img id="imgAssinaturaSalva" alt="Assinatura Digital">
+                <div class="linha-assinatura"></div>
+                <small id="legendaAssinatura">Assinado eletronicamente via PsiSaúde</small>
+            </div>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="layout.js"></script>
+<script src="termos-uso.js"></script>
+
+</body>
+</html>

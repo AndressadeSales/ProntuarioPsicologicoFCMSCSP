@@ -1,0 +1,40 @@
+[
+  {
+    "id_paciente": "PAC-1001",
+    "dados_pessoais": {
+      "nome_completo": "Ana Silva Santos",
+      "data_nascimento": "1998-05-14",
+      "cpf": "123.456.789-00",
+      "genero": "Feminino",
+      "telefone": "(11) 98765-4321",
+      "email": "ana.santos@email.com",
+      "ocupacao": "Estudante Universitária"
+    },
+    "anamnese": {
+      "queixa_principal": "Sintomas frequentes de ansiedade e insônia em períodos de provas.",
+      "historico_sintomas": "Relata taquicardia, pensamentos acelerados e dificuldade de concentração há cerca de 6 meses.",
+      "historico_familiar": "Mãe com diagnóstico de Transtorno de Ansiedade Generalizada (TAG).",
+      "medicamentos_em_uso": []
+    },
+    "sessoes": [
+      {
+        "numero_sessao": 1,
+        "data_sessao": "2026-10-05",
+        "estudante_responsavel": "Mariana Costa",
+        "supervisor_responsavel": "Prof. Dr. Roberto Almeida",
+        "relato_evolucao": "Primeiro acolhimento. Paciente demonstrou abertura ao relato e estabeleceu bom vínculo terapêutico.",
+        "hipotese_diagnostica": "Ansiedade Reativa a estressores acadêmicos.",
+        "encaminhamentos": "Orientação de higiene do sono e técnicas de respiração diafragmática."
+      },
+      {
+        "numero_sessao": 2,
+        "data_sessao": "2026-10-12",
+        "estudante_responsavel": "Mariana Costa",
+        "supervisor_responsavel": "Prof. Dr. Roberto Almeida",
+        "relato_evolucao": "Paciente relata leve melhora no padrão de sono após aplicação das técnicas de respiração.",
+        "hipotese_diagnostica": "Acompanhamento de sintomas ansiosos.",
+        "encaminhamentos": "Manutenção das estratégias de autorregulação e reestruturação cognitiva."
+      }
+    ]
+  }
+]

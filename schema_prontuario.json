@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ProntuarioPacienteFCMSCSP",
+  "type": "object",
+  "properties": {
+    "id_paciente": { "type": "string", "pattern": "^PAC-\\d{4}$" },
+    "dados_pessoais": {
+      "type": "object",
+      "properties": {
+        "nome_completo": { "type": "string" },
+        "data_nascimento": { "type": "string", "format": "date" },
+        "cpf": { "type": "string" },
+        "genero": { "type": "string" },
+        "telefone": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "ocupacao": { "type": "string" }
+      },
+      "required": ["nome_completo", "data_nascimento", "cpf"]
+    },
+    "anamnese": {
+      "type": "object",
+      "properties": {
+        "queixa_principal": { "type": "string" },
+        "historico_sintomas": { "type": "string" },
+        "historico_familiar": { "type": "string" },
+        "medicamentos_em_uso": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "required": ["queixa_principal"]
+    },
+    "sessoes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "numero_sessao": { "type": "integer" },
+          "data_sessao": { "type": "string", "format": "date" },
+          "estudante_responsavel": { "type": "string" },
+          "supervisor_responsavel": { "type": "string" },
+          "relato_evolucao": { "type": "string" },
+          "hipotese_diagnostica": { "type": "string" },
+          "encaminhamentos": { "type": "string" }
+        },
+        "required": ["numero_sessao", "data_sessao", "relato_evolucao"]
+      }
+    }
+  },
+  "required": ["id_paciente", "dados_pessoais", "anamnese", "sessoes"]
+}

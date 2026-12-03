@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links Úteis - PsiSaúde</title>
+
+    <script>
+        if (localStorage.getItem("sidebarClosed") === "true") {
+            document.documentElement.classList.add("sidebar-fechada");
+        }
+    </script>
+
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="links-uteis.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <div class="top-left">
+        <button class="menu-btn" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <h1 class="logo">PsiSaúde</h1>
+    </div>
+
+    <div class="top-right">
+        <i class="fa-solid fa-bell"></i>
+
+        <div class="user-menu">
+            <div class="user-trigger" onclick="toggleUserMenu()">
+                <i class="fa-solid fa-user"></i>
+
+                <div class="user-info">
+                    <strong id="nomeUsuarioTopo">Andressa de Sales Fernandes</strong>
+                    <span id="cargoUsuarioTopo">Administrador(a)</span>
+                </div>
+
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+
+            <div class="dropdown-menu" id="dropdownMenu">
+                <a href="alterar-senha.html"><i class="fa-solid fa-key"></i> Alterar senha</a>
+                <a href="links-uteis.html"><i class="fa-solid fa-link"></i> Links úteis</a>
+                <a href="manual.html"><i class="fa-solid fa-circle-info"></i> Sobre</a>
+                <a href="termos-uso.html"><i class="fa-solid fa-file-lines"></i> Termos de uso</a>
+                <hr>
+                <a href="#" onclick="sair()"><i class="fa-solid fa-right-from-bracket"></i> Sair</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+
+    <aside class="sidebar" id="sidebar">
+        <ul>
+            <li onclick="window.location.href='agenda.html'">
+                <i class="fa-solid fa-calendar-days"></i>
+                <span class="text">Agenda</span>
+            </li>
+
+            <li onclick="window.location.href='lista-atendimento.html'">
+                <i class="fa-solid fa-list-check"></i>
+                <span class="text">Lista de Atendimento</span>
+            </li>
+
+            <li onclick="window.location.href='prontuarios.html'">
+                <i class="fa-solid fa-file-medical"></i>
+                <span class="text">Prontuários</span>
+            </li>
+
+            <li onclick="window.location.href='lista-colaboradores.html'">
+                <i class="fa-solid fa-users-gear"></i>
+                <span class="text">Colaboradores</span>
+            </li>
+
+            <li onclick="window.location.href='adicionar-paciente.html'">
+                <i class="fa-solid fa-user-plus"></i>
+                <span class="text">Adicionar Paciente</span>
+            </li>
+
+            <li onclick="window.location.href='adicionar-colaborador.html'">
+                <i class="fa-solid fa-user-doctor"></i>
+                <span class="text">Adicionar Colaborador</span>
+            </li>
+
+            <li onclick="window.location.href='adicionar-aluno.html'">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span class="text">Adicionar Aluno</span>
+            </li>
+
+            <li onclick="window.location.href='atividade-coletiva.html'">
+                <i class="fa-solid fa-people-group"></i>
+                <span class="text">Atividade Coletiva</span>
+            </li>
+
+            <li onclick="window.location.href='relatorios.html'">
+                <i class="fa-solid fa-chart-column"></i>
+                <span class="text">Relatórios</span>
+            </li>
+
+            <li onclick="window.location.href='auditoria.html'">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span class="text">Auditoria</span>
+            </li>
+
+            <li onclick="window.location.href='configuracoes.html'">
+                <i class="fa-solid fa-gear"></i>
+                <span class="text">Configurações</span>
+            </li>
+        </ul>
+    </aside>
+
+    <main class="content">
+
+        <div class="cabecalho-pagina">
+            <div class="icone-pagina">
+                <i class="fa-solid fa-link"></i>
+            </div>
+
+            <div>
+                <h2>Links Úteis e Referências</h2>
+                <p>Acesso rápido a portais oficiais, conselhos de classe, legislações e diretrizes da Psicologia.</p>
+            </div>
+        </div>
+
+        <div class="links-grid">
+            <!-- Categoria 1: Conselhos -->
+            <section class="link-card">
+                <div class="link-card-header">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    <h3>Conselhos de Psicologia</h3>
+                </div>
+                <ul class="link-list">
+                    <li>
+                        <a href="https://site.cfp.org.br/" target="_blank" rel="noopener noreferrer">
+                            <strong>Conselho Federal de Psicologia (CFP)</strong>
+                            <span>Portal oficial, resoluções, notas técnicas e publicações.</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.crpsp.org.br/" target="_blank" rel="noopener noreferrer">
+                            <strong>Conselho Regional de Psicologia - SP (CRP-06)</strong>
+                            <span>Serviços ao profissional, cadastro, ética e eventos em São Paulo.</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://cadastro.cfp.org.br/" target="_blank" rel="noopener noreferrer">
+                            <strong>Cadastro Nacional de Psicólogas(os)</strong>
+                            <span>Consulta pública de registro profissional ativo no CFP/CRP.</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Categoria 2: Diretrizes e Ética -->
+            <section class="link-card">
+                <div class="link-card-header">
+                    <i class="fa-solid fa-file-contract"></i>
+                    <h3>Diretrizes e Documentos Psicológicos</h3>
+                </div>
+                <ul class="link-list">
+                    <li>
+                        <a href="https://site.cfp.org.br/wp-content/uploads/2012/07/codigo-de-etica-psicologia.pdf" target="_blank" rel="noopener noreferrer">
+                            <strong>Código de Ética Profissional do Psicólogo</strong>
+                            <span>Princípios fundamentais, responsabilidades e sigilo profissional.</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://atosoficiais.com.br/cfp/resolucao-do-exercicio-profissional-n-6-2019" target="_blank" rel="noopener noreferrer">
+                            <strong>Resolução CFP nº 06/2019</strong>
+                            <span>Regras para elaboração de documentos escritos produzidos pela(o) psicóloga(o).</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://atosoficiais.com.br/cfp/resolucao-do-exercicio-profissional-n-1-2009" target="_blank" rel="noopener noreferrer">
+                            <strong>Resolução CFP nº 01/2009 (Registro Documental)</strong>
+                            <span>Obrigatoriedade e normas de guarda de prontuários psicológicos.</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://e-psi.cfp.org.br/" target="_blank" rel="noopener noreferrer">
+                            <strong>Plataforma e-Psi (Atendimento Online)</strong>
+                            <span>Cadastro e diretrizes para prestação de serviços psicológicos por TICs.</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Categoria 3: Governo e Saúde Pública -->
+            <section class="link-card">
+                <div class="link-card-header">
+                    <i class="fa-solid fa-landmark"></i>
+                    <h3>Governo, SUS e Saúde Mental</h3>
+                </div>
+                <ul class="link-list">
+                    <li>
+                        <a href="https://www.gov.br/saude/pt-br" target="_blank" rel="noopener noreferrer">
+                            <strong>Ministério da Saúde (Gov.br)</strong>
+                            <span>Políticas públicas de saúde, protocolos clínicos e RAPS.</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.gov.br/saude/pt-br/composicao/saes/desmad/raps" target="_blank" rel="noopener noreferrer">
+                            <strong>Rede de Atenção Psicossocial (RAPS)</strong>
+                            <span>Diretrizes de atendimento em saúde mental no Sistema Único de Saúde.</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://cnes.datasus.gov.br/" target="_blank" rel="noopener noreferrer">
+                            <strong>CNES - Cadastro Nacional de Estabelecimentos de Saúde</strong>
+                            <span>Consulta de unidades de saúde, equipes e profissionais vinculados ao SUS.</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.gov.br/anpd/pt-br" target="_blank" rel="noopener noreferrer">
+                            <strong>ANPD - Lei Geral de Proteção de Dados (LGPD)</strong>
+                            <span>Orientações sobre proteção de dados pessoais sensíveis na área da saúde.</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+    </main>
+
+</div>
+
+<script src="layout.js"></script>
+
+</body>
+</html>

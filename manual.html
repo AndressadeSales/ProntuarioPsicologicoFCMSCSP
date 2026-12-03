@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre e Manual do Sistema - PsiSaúde</title>
+
+    <script>
+        if (localStorage.getItem("sidebarClosed") === "true") {
+            document.documentElement.classList.add("sidebar-fechada");
+        }
+    </script>
+
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="manual.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <div class="top-left">
+        <button class="menu-btn" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <h1 class="logo">PsiSaúde</h1>
+    </div>
+
+    <div class="top-right">
+        <i class="fa-solid fa-bell"></i>
+
+        <div class="user-menu">
+            <div class="user-trigger" onclick="toggleUserMenu()">
+                <i class="fa-solid fa-user"></i>
+
+                <div class="user-info">
+                    <strong id="nomeUsuarioTopo">Andressa de Sales Fernandes</strong>
+                    <span id="cargoUsuarioTopo">Administrador(a)</span>
+                </div>
+
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+
+            <div class="dropdown-menu" id="dropdownMenu">
+                <a href="alterar-senha.html"><i class="fa-solid fa-key"></i> Alterar senha</a>
+                <a href="links-uteis.html"><i class="fa-solid fa-link"></i> Links úteis</a>
+                <a href="manual.html"><i class="fa-solid fa-circle-info"></i> Sobre</a>
+                <a href="termos-uso.html"><i class="fa-solid fa-file-lines"></i> Termos de uso</a>
+                <hr>
+                <a href="#" onclick="sair()"><i class="fa-solid fa-right-from-bracket"></i> Sair</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+
+    <aside class="sidebar" id="sidebar">
+        <ul>
+            <li onclick="window.location.href='agenda.html'">
+                <i class="fa-solid fa-calendar-days"></i>
+                <span class="text">Agenda</span>
+            </li>
+
+            <li onclick="window.location.href='lista-atendimento.html'">
+                <i class="fa-solid fa-list-check"></i>
+                <span class="text">Lista de Atendimento</span>
+            </li>
+
+            <li onclick="window.location.href='prontuarios.html'">
+                <i class="fa-solid fa-file-medical"></i>
+                <span class="text">Prontuários</span>
+            </li>
+
+            <li onclick="window.location.href='lista-colaboradores.html'">
+                <i class="fa-solid fa-users-gear"></i>
+                <span class="text">Colaboradores</span>
+            </li>
+
+            <li onclick="window.location.href='adicionar-paciente.html'">
+                <i class="fa-solid fa-user-plus"></i>
+                <span class="text">Adicionar Paciente</span>
+            </li>
+
+            <li onclick="window.location.href='adicionar-colaborador.html'">
+                <i class="fa-solid fa-user-doctor"></i>
+                <span class="text">Adicionar Colaborador</span>
+            </li>
+
+            <li onclick="window.location.href='adicionar-aluno.html'">
+                <i class="fa-solid fa-user-graduate"></i>
+                <span class="text">Adicionar Aluno</span>
+            </li>
+
+            <li onclick="window.location.href='atividade-coletiva.html'">
+                <i class="fa-solid fa-people-group"></i>
+                <span class="text">Atividade Coletiva</span>
+            </li>
+
+            <li onclick="window.location.href='relatorios.html'">
+                <i class="fa-solid fa-chart-column"></i>
+                <span class="text">Relatórios</span>
+            </li>
+
+            <li onclick="window.location.href='auditoria.html'">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span class="text">Auditoria</span>
+            </li>
+
+            <li onclick="window.location.href='configuracoes.html'">
+                <i class="fa-solid fa-gear"></i>
+                <span class="text">Configurações</span>
+            </li>
+        </ul>
+    </aside>
+
+    <main class="content">
+
+        <div class="cabecalho-pagina">
+            <div class="icone-pagina">
+                <i class="fa-solid fa-circle-info"></i>
+            </div>
+
+            <div>
+                <h2>Sobre o PsiSaúde e Manual do Usuário</h2>
+                <p>Sistema de Prontuário Eletrônico Psicológico e Gestão Clínica — FCMSCSP • Versão 1.0</p>
+            </div>
+        </div>
+
+        <div class="manual-layout">
+            <!-- Sumário Lateral -->
+            <aside class="manual-toc">
+                <h4><i class="fa-solid fa-compass"></i> Navegação Rápida</h4>
+                <ul>
+                    <li><a href="#sobre-sistema">1. Sobre o PsiSaúde</a></li>
+                    <li><a href="#acesso-navegacao">2. Acesso e Navegação</a></li>
+                    <li><a href="#modulo-agenda">3. Agenda Clínica</a></li>
+                    <li><a href="#modulo-pacientes">4. Cadastro de Pacientes</a></li>
+                    <li><a href="#modulo-atendimento">5. Atendimentos e Evolução</a></li>
+                    <li><a href="#modulo-prontuarios">6. Prontuário Eletrônico</a></li>
+                    <li><a href="#modulo-coletiva">7. Atividades Coletivas</a></li>
+                    <li><a href="#modulo-equipe">8. Colaboradores e Alunos</a></li>
+                    <li><a href="#modulo-gestao">9. Relatórios, Auditoria e Ajustes</a></li>
+                    <li><a href="#etica-lgpd">10. Ética e Segurança (CFP/LGPD)</a></li>
+                </ul>
+            </aside>
+
+            <!-- Corpo do Manual -->
+            <div class="manual-body">
+                <!-- 1. SOBRE -->
+                <section id="sobre-sistema" class="manual-section">
+                    <h3>1. Sobre o PsiSaúde</h3>
+                    <p>O <strong>PsiSaúde</strong> é uma plataforma web desenvolvida para apoiar o fluxo clínico, acadêmico e administrativo de serviços de Psicologia. O sistema centraliza o agendamento de sessões, o registro documental de atendimentos individuais e em grupo, o acompanhamento de estagiários e supervisores e a geração de indicadores assistenciais.</p>
+                    <div class="info-box">
+                        <strong><i class="fa-solid fa-graduation-cap"></i> Finalidade Acadêmica e Assistencial:</strong> Projetado em conformidade com as diretrizes do Conselho Federal de Psicologia (CFP) e a Lei Geral de Proteção de Dados (LGPD), garantindo rastreabilidade e sigilo profissional.
+                    </div>
+                </section>
+
+                <!-- 2. ACESSO E NAVEGAÇÃO -->
+                <section id="acesso-navegacao" class="manual-section">
+                    <h3>2. Acesso, Segurança e Navegação</h3>
+                    <ul>
+                        <li><strong>Login e Recuperação:</strong> O acesso é realizado via e-mail/usuário e senha cadastrados na tela inicial (<code>login.html</code>). Caso esqueça sua credencial, utilize a opção <em>Esqueci minha senha</em> para redefinição.</li>
+                        <li><strong>Barra Lateral (Menu Principal):</strong> Localizada à esquerda, dá acesso rápido a todos os módulos operacionais. Clique no ícone <i class="fa-solid fa-bars"></i> no canto superior esquerdo para expandir ou recolher os rótulos do menu.</li>
+                        <li><strong>Menu do Usuário (Canto Superior Direito):</strong> Ao clicar sobre seu nome, você pode alterar sua senha, consultar links oficiais da Psicologia, acessar este manual, ler os termos de uso ou encerrar a sessão com segurança em <strong>Sair</strong>.</li>
+                    </ul>
+                </section>
+
+                <!-- 3. AGENDA -->
+                <section id="modulo-agenda" class="manual-section">
+                    <h3>3. Agenda Clínica</h3>
+                    <p>A <strong>Agenda</strong> é a tela principal de operação diária para organização dos horários de atendimento:</p>
+                    <ol>
+                        <li><strong>Seleção de Data:</strong> Utilize o calendário mensal à esquerda para alternar entre os dias ou clique no botão <strong>Hoje</strong> para voltar imediatamente à data atual.</li>
+                        <li><strong>Novo Agendamento:</strong> Clique em <strong>+ Adicionar agendamento</strong> na faixa de horário desejada, selecione o paciente cadastrado, informe a modalidade (triagem, psicoterapia individual, retorno, etc.) e confirme.</li>
+                        <li><strong>Busca por Paciente:</strong> Use o campo <em>Agenda do paciente</em> na coluna esquerda para filtrar todos os horários vinculados a um paciente específico.</li>
+                        <li><strong>Navegação Rápida:</strong> Utilize as setas <code>&lt;</code> e <code>&gt;</code> ao lado da data exibida para avançar ou retroceder um dia por vez.</li>
+                    </ol>
+                </section>
+
+                <!-- 4. PACIENTES -->
+                <section id="modulo-pacientes" class="manual-section">
+                    <h3>4. Cadastro de Pacientes</h3>
+                    <p>Para realizar agendamentos e abrir prontuários, o paciente deve estar registrado no banco de dados:</p>
+                    <ul>
+                        <li>Acesse <strong>Adicionar Paciente</strong> no menu lateral.</li>
+                        <li>Preencha os dados pessoais obrigatórios (nome completo, data de nascimento, CPF/documento, telefone e endereço).</li>
+                        <li>Em casos de atendimento a crianças ou adolescentes, preencha obrigatoriamente os dados do <strong>Responsável Legal</strong>.</li>
+                    </ul>
+                </section>
+
+                <!-- 5. ATENDIMENTOS -->
+                <section id="modulo-atendimento" class="manual-section">
+                    <h3>5. Lista de Atendimentos e Registro de Sessão</h3>
+                    <p>O fluxo de atendimento divide-se em duas etapas principais:</p>
+                    <ul>
+                        <li><strong>Lista de Atendimento:</strong> Exibe todos os pacientes agendados no dia, permitindo acompanhar o status da recepção (<em>Agendado</em>, <em>Aguardando</em>, <em>Em atendimento</em>, <em>Finalizado</em> ou <em>Falta</em>).</li>
+                        <li><strong>Tela de Atendimento:</strong> Ao iniciar a sessão, o profissional ou estagiário registra a queixa principal, anamnese inicial, evolução clínica da sessão, hipóteses diagnósticas e encaminhamentos.</li>
+                    </ul>
+                </section>
+
+                <!-- 6. PRONTUÁRIOS -->
+                <section id="modulo-prontuarios" class="manual-section">
+                    <h3>6. Prontuário Eletrônico e Impressão</h3>
+                    <p>No módulo <strong>Prontuários</strong>, é possível pesquisar qualquer paciente pelo nome ou documento para visualizar seu histórico clínico completo:</p>
+                    <ul>
+                        <li>Todas as evoluções ficam organizadas em ordem cronológica, identificando o profissional/aluno responsável e a data/hora do registro.</li>
+                        <li>Utilize o recurso de <strong>Visualizar / Imprimir Prontuário</strong> para gerar uma versão formatada para arquivamento físico, supervisão acadêmica ou emissão de documentos psicológicos (conforme Resolução CFP nº 06/2019).</li>
+                    </ul>
+                </section>
+
+                <!-- 7. ATIVIDADE COLETIVA -->
+                <section id="modulo-coletiva" class="manual-section">
+                    <h3>7. Atividades Coletivas</h3>
+                    <p>Destinado ao registro de grupos terapêuticos, oficinas de saúde mental, salas de espera, rodas de conversa e ações comunitárias:</p>
+                    <ul>
+                        <li>Informe a data, o tema da atividade, o tipo de grupo e os profissionais facilitadores.</li>
+                        <li>Adicione múltiplos participantes em um único registro para alimentar automaticamente a produtividade coletiva da unidade.</li>
+                    </ul>
+                </section>
+
+                <!-- 8. EQUIPE -->
+                <section id="modulo-equipe" class="manual-section">
+                    <h3>8. Gestão de Colaboradores e Alunos</h3>
+                    <p>Módulo exclusivo para perfis administrativos e de coordenação:</p>
+                    <ul>
+                        <li><strong>Colaboradores:</strong> Cadastro e listagem de psicólogos clínicos, docentes e supervisores, incluindo número de registro no Conselho Regional de Psicologia (CRP) e equipe/setor.</li>
+                        <li><strong>Adicionar Aluno:</strong> Cadastro de estagiários e residentes vinculados à instituição, permitindo associá-los aos respectivos supervisores e agendas de atendimento.</li>
+                    </ul>
+                </section>
+
+                <!-- 9. GESTÃO -->
+                <section id="modulo-gestao" class="manual-section">
+                    <h3>9. Relatórios, Auditoria e Configurações</h3>
+                    <ul>
+                        <li><strong>Relatórios:</strong> Consolida dados estatísticos de atendimentos realizados, taxa de absenteísmo (faltas), volume por profissional/aluno e perfil demográfico dos pacientes.</li>
+                        <li><strong>Auditoria:</strong> Registra o histórico de segurança do sistema (quem acessou, criou ou alterou prontuários e cadastros, com data e hora), assegurando transparência e controle institucional.</li>
+                        <li><strong>Configurações:</strong> Permite personalizar parâmetros gerais da clínica/serviço, horários padrão de funcionamento e preferências do sistema.</li>
+                    </ul>
+                </section>
+
+                <!-- 10. ÉTICA E LGPD -->
+                <section id="etica-lgpd" class="manual-section">
+                    <h3>10. Boas Práticas Éticas e Proteção de Dados</h3>
+                    <div class="warning-box">
+                        <strong><i class="fa-solid fa-lock"></i> Compromisso com o Sigilo:</strong>
+                        <ul>
+                            <li>Nunca compartilhe sua senha pessoal com terceiros ou deixe sua sessão aberta em computadores compartilhados.</li>
+                            <li>Registre nos prontuários apenas informações estritamente necessárias ao acompanhamento psicológico, respeitando a <strong>Resolução CFP nº 01/2009</strong>.</li>
+                            <li>Dados de saúde são classificados como <strong>dados pessoais sensíveis</strong> pela LGPD (Lei nº 13.709/2018); qualquer exportação ou impressão deve ser armazenada em local seguro e restrito.</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+    </main>
+
+</div>
+
+<script src="layout.js"></script>
+
+</body>
+</html>
